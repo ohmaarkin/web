@@ -1,0 +1,79 @@
+body{
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    background-color: black;
+    color: lightgray;
+    padding: 20px;
+    text-align: center;
+}
+
+a#github {
+    margin-right: 15px;
+    color:darkblue;
+    font-size: 24px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+a#github:hover {
+    color: orange;
+    transform: scale(1.1);
+}
+
+
+nav ul{
+    list-style:none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+
+.menu{
+    flex:1;
+    display: flex;
+   
+}
+
+.esquerda{
+    width: 10%;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+
+.centro{
+    width: 80%;
+    background-color: beige;
+    padding: 20px;
+}
+
+
+.academica{
+    width: 20%;
+    font-size: 20px;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+
+
+img#esq {
+    width: 100%;
+
+}
+
